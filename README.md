@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="tsconfig.json"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
-  <a href="package.json"><img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white"></a>
-  <a href="package.json"><img alt="React 19" src="https://img.shields.io/badge/React-19-087EA4?style=flat-square&logo=react&logoColor=white"></a>
+  <a href="tsconfig.json"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-171717?style=flat-square&logo=typescript&logoColor=white"></a>
+  <a href="package.json"><img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-171717?style=flat-square&logo=nextdotjs&logoColor=white"></a>
+  <a href="package.json"><img alt="React 19" src="https://img.shields.io/badge/React-19-171717?style=flat-square&logo=react&logoColor=white"></a>
 </p>
 
 <p align="center">
